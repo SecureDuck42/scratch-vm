@@ -1,13 +1,6 @@
 ## scratch-vm
 
-## **⚠️ NOTICE: Repository Migration to Mono-Repo ⚠️**
 
-The Scratch Team has migrated the `scratch-vm` module into a new mono-repo,
-[`scratch-editor`](https://github.com/scratchfoundation/scratch-editor). This independent `scratch-vm` repository
-**will be archived**. Any new issues or pull requests should be opened in the mono-repo.
-
-The new mono-repo version of `scratch-vm` is published to the NPM registry as
-[`@scratch/scratch-vm`](https://www.npmjs.com/package/@scratch/scratch-vm).
 
 **Contributors:**
 
